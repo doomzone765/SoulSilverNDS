@@ -1,0 +1,7 @@
+echo "# SoulSilverNDS" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/doomzone765/SoulSilverNDS.git
+git push -u origin main
